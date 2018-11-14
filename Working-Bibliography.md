@@ -13,5 +13,9 @@ This bibliography gives the timeline of work for the fall semester of 2018.
 
 ## September 2018
 #### Project Conception
+
 #### Abstract
-#### Reading Summarizations / Sources
+
+## Reading Summarizations / Sources
+- [Gentzkow & Shapiro 2016](https://www.nber.org/papers/w22423.pdf)
+- [Grimmer & Stewart 2010](https://web.stanford.edu/~jgrimmer/tad2.pdf)
